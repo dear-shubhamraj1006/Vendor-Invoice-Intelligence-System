@@ -1,4 +1,21 @@
 The Vendor Invoice Intelligence System helps organizations improve financial operations through machine learning and data analytics.
+## Live Demo
+
+Try the Vendor Invoice Intelligence System:
+
+[Launch Streamlit Application](https://vendor-invoice-intelligence-system-51364956.streamlit.app/)
+
+### Features
+- Freight Cost Prediction
+- Invoice Manual Approval Prediction
+- Machine Learning-Based Risk Assessment
+- Interactive Streamlit Dashboard
+
+### Features
+- Freight Cost Prediction
+- Invoice Manual Approval Prediction
+- Machine Learning-Based Risk Assessment
+- Interactive Streamlit Dashboard
 
 ### Key Business Objectives
 
